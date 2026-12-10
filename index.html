@@ -40,6 +40,14 @@
     .hero-note{font-size:.84rem;color:#68716b;margin:.85rem 0 0}
     .price-chip{display:inline-flex;align-items:center;gap:.45rem;border:1px solid rgba(47,93,78,.18);background:rgba(228,236,230,.7);padding:.52rem .85rem;border-radius:999px;font-size:.9rem;font-weight:600;margin:0 0 1.15rem}
     .price-chip strong{color:var(--clay-dark)}
+    .price-line{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.55rem}
+    .old-price{font-size:.82rem;color:#788078;text-decoration:line-through;text-decoration-thickness:1.5px;font-weight:500}
+    .current-price{font-weight:800;color:var(--clay-dark);font-size:1.05rem}
+    .discount-badge{display:inline-flex;align-items:center;background:#e4ece6;color:var(--green);border:1px solid rgba(47,93,78,.16);border-radius:999px;padding:.2rem .55rem;font-size:.72rem;font-weight:800;white-space:nowrap}
+    .offer-pricing{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:.7rem;margin:.7rem 0 .25rem}
+    .offer-pricing .old-price{color:#c7d3ca;font-size:1rem}
+    .offer-pricing .current-price{font-family:var(--serif);font-size:clamp(2.8rem,7vw,4rem);line-height:1;color:#f1c780}
+    .offer-pricing .discount-badge{background:rgba(230,181,98,.14);border-color:rgba(238,201,126,.35);color:#f1c780;font-size:.78rem}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;background:var(--clay);color:white;text-decoration:none;font-weight:700;padding:.95rem 1.25rem;border-radius:999px;box-shadow:0 10px 24px rgba(168,79,44,.16);transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
     .btn:hover{background:var(--clay-dark);transform:translateY(-2px);box-shadow:0 14px 28px rgba(168,79,44,.2)}
     .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #daa98e;outline-offset:3px}
@@ -146,7 +154,11 @@
         <span class="eyebrow">Guide pratique · PDF + audio</span>
         <h1>En 7 jours, trouve les mots justes pour <em>ce que tu ressens.</em></h1>
         <p class="hero-copy">Reconnais ce que tu ressens, puis prépare une phrase simple pour le dire.</p>
-        <p class="price-chip"><strong>5 000 FCFA</strong> · paiement unique</p>
+        <div class="price-chip price-line" aria-label="Prix promotionnel : 3 500 FCFA au lieu de 5 000 FCFA">
+          <span class="old-price">5 000 FCFA</span>
+          <strong class="current-price">3 500 FCFA</strong>
+          <span class="discount-badge">-30 %</span>
+        </div>
         <div><a class="btn" href="#chariow-widget">Payer maintenant <span class="btn-arrow" aria-hidden="true">→</span></a></div>
                 <div class="stat-row" aria-label="Contenu du guide"><span class="stat"><strong>7 jours</strong> de pratique</span><span class="stat"><strong>9</strong> chapitres à écouter</span><span class="stat"><strong>7</strong> exercices guidés</span><span class="stat">Téléchargement <strong>immédiat</strong></span></div>
       </div>
@@ -247,7 +259,11 @@
             <span class="eyebrow">Le pack complet</span>
             <h2 id="offre-title">Commence par mettre un mot sur ce que tu ressens.</h2>
             <p class="result">Dans 7 jours, tu auras <strong>une phrase claire à dire</strong> et <strong>un rituel de 5 minutes</strong> pour faire le point.</p>
-            <p class="offer-price">5 000 <span style="font-size:.48em">FCFA</span></p>
+            <div class="offer-pricing" aria-label="Prix promotionnel : 3 500 FCFA au lieu de 5 000 FCFA">
+              <span class="old-price">5 000 FCFA</span>
+              <strong class="current-price">3 500 <span style="font-size:.48em">FCFA</span></strong>
+              <span class="discount-badge">-30 %</span>
+            </div>
             <p class="offer-sub">Paiement unique · téléchargement automatique après paiement</p>
             <a class="btn" href="#chariow-widget">Payer maintenant <span class="btn-arrow" aria-hidden="true">→</span></a>
             
